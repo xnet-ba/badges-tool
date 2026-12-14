@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="220" viewBox="0 0 1200 220">
+  <rect width="1200" height="220" fill="#0a0f0a"/>
+  <rect x="0" y="0" width="1200" height="6" fill="#00FF41"/>
+  <text x="60" y="105" font-family="monospace" font-size="54" fill="#00FF41">visitor@matrix:~$ badges --all</text>
+  <text x="60" y="160" font-family="monospace" font-size="26" fill="#9dffb0">static · dynamic · raster · 3D · beads — one skill</text>
+  <rect x="0" y="214" width="1200" height="6" fill="#00FF41"/>
+</svg>
